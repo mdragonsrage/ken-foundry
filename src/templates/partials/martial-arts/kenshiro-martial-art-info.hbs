@@ -19,15 +19,11 @@
         <label>
             <span>{{localize "KENSHIRO.MartialArts.Level"}}</span>
             <select name="system.level">
-                {{#each levelChoices}}
-                    <option value="{{this}}" {{#if (eq this ../system.level)}}selected{{/if}}>
-                        {{#if (eq this null)}}
-                            X
-                        {{else}}
-                            {{this}}
-                        {{/if}}
-                    </option>
-                {{/each}}
+                {{selectOptions levelChoices
+                                selected=system.level
+                                valueAttr="value"
+                                labelAttr="label"
+                }}
             </select>
         </label>
     </div>

@@ -1,3 +1,5 @@
+import {SCHOOL_LEVEL_OPTIONS} from "../../constants.js";
+
 export class KenshiroMartialArtSheet extends foundry.applications.api.HandlebarsApplicationMixin(
     foundry.applications.sheets.ItemSheetV2
 ) {
@@ -58,8 +60,7 @@ export class KenshiroMartialArtSheet extends foundry.applications.api.Handlebars
         context.system = item.system;
         context.itemName = item.name;
 
-        const levelField = item.system.schema.fields.level;
-        context.levelChoices =  levelField.choices ?? [];
+        context.levelChoices =  SCHOOL_LEVEL_OPTIONS;
 
         return context;
     }
