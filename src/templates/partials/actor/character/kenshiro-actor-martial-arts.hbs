@@ -100,10 +100,12 @@
                        title='{{localize "KENSHIRO.MartialArts.Edit"}}'>
                         <i class="fas fa-edit"></i>
                     </a>
+                {{#if ma.system.canBeDeleted}}
                     <a class="martial-art-control" data-action="delete"
                        title='{{localize "KENSHIRO.MartialArts.Delete"}}'>
                         <i class="fas fa-trash"></i>
                     </a>
+                {{/if}}
                 </div>
             </li>
         {{else}}

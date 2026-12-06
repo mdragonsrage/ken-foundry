@@ -1,7 +1,7 @@
 import {KenshiroActorSheet} from "./modules/sheets/actors/kenshiro-actor-sheet.js";
 import {CharacterData} from './models/actors/kenshiro-actor-model.js';
 import {MartialArtData} from "./models/items/kenshiro-martial-art-model.js";
-import {FeatData} from "./models/items/kenshiro-feat-model.js";
+import FeatData from "./models/items/kenshiro-feat-model.js";
 import {KenshiroMartialArtSheet} from "./modules/sheets/items/kenshiro-martial-art-sheet.js";
 import {KenshiroFeatSheet} from "./modules/sheets/items/kenshiro-feat-sheet.js";
 
@@ -53,7 +53,8 @@ Hooks.on("preCreateActor", (actor, data, options, userId) => {
                     dmg: "C(PV) B(PR)",
                     special: "---",
                     notes: "---",
-                    used: false
+                    used: false,
+                    canBeDeleted: false
                 }
             },
             {
@@ -70,7 +71,8 @@ Hooks.on("preCreateActor", (actor, data, options, userId) => {
                     dmg: "C(PV) C(PR)",
                     special: "---",
                     notes: "---",
-                    used: false
+                    used: false,
+                    canBeDeleted: false
                 }
             },
             {
@@ -85,7 +87,8 @@ Hooks.on("preCreateActor", (actor, data, options, userId) => {
                     dmg: "B(PR)",
                     special: "---",
                     notes: `${game.i18n.localize("MARTIALARTS.Notes.Immobilize")}`,
-                    used: false
+                    used: false,
+                    canBeDeleted: false
                 }
             },
             {
@@ -100,7 +103,8 @@ Hooks.on("preCreateActor", (actor, data, options, userId) => {
                     dmg: "B(PV) D(PR)",
                     special: "---",
                     notes: "---",
-                    used: false
+                    used: false,
+                    canBeDeleted: false
                 }
             },
             {
@@ -115,7 +119,8 @@ Hooks.on("preCreateActor", (actor, data, options, userId) => {
                     dmg: "B(PR)",
                     special: "---",
                     notes: "---",
-                    used: false
+                    used: false,
+                    canBeDeleted: false
                 }
             },
             {
@@ -132,7 +137,8 @@ Hooks.on("preCreateActor", (actor, data, options, userId) => {
                     dmg: "B(PR)",
                     special: "---",
                     notes: `${game.i18n.localize("MARTIALARTS.Notes.Crushing")}`,
-                    used: false
+                    used: false,
+                    canBeDeleted: false
                 }
             },
             {
@@ -147,7 +153,8 @@ Hooks.on("preCreateActor", (actor, data, options, userId) => {
                     dmg: "B(PV) D(PR)",
                     special: "---",
                     notes: "---",
-                    used: false
+                    used: false,
+                    canBeDeleted: false
                 }
             },
             {
@@ -164,7 +171,8 @@ Hooks.on("preCreateActor", (actor, data, options, userId) => {
                     dmg: "D(PV) B(PR)",
                     special: "---",
                     notes:  `${game.i18n.localize("MARTIALARTS.Notes.FlyingKick")}`,
-                    used: false
+                    used: false,
+                    canBeDeleted: false
                 }
             },
             {
@@ -181,7 +189,8 @@ Hooks.on("preCreateActor", (actor, data, options, userId) => {
                     dmg: "D(PV) B(PR)",
                     special: "---",
                     notes:  `${game.i18n.localize("MARTIALARTS.Notes.Endure")}`,
-                    used: false
+                    used: false,
+                    canBeDeleted: false
                 }
             },
             {
@@ -198,7 +207,8 @@ Hooks.on("preCreateActor", (actor, data, options, userId) => {
                     dmg: `${game.i18n.localize("MARTIALARTS.Dmg.Weapon")}`,
                     special: "---",
                     notes:  `${game.i18n.localize("MARTIALARTS.Notes.Weapon")}`,
-                    used: false
+                    used: false,
+                    canBeDeleted: false
                 }
             },
             {
@@ -215,7 +225,8 @@ Hooks.on("preCreateActor", (actor, data, options, userId) => {
                     dmg: `${game.i18n.localize("MARTIALARTS.Dmg.Weapon")}`,
                     special: "---",
                     notes:  `${game.i18n.localize("MARTIALARTS.Notes.Weapon")}`,
-                    used: false
+                    used: false,
+                    canBeDeleted: false
                 }
             },
             {
@@ -232,7 +243,8 @@ Hooks.on("preCreateActor", (actor, data, options, userId) => {
                     dmg: "C(PV)",
                     special: "---",
                     notes:  `${game.i18n.localize("MARTIALARTS.Notes.Weapon")}`,
-                    used: false
+                    used: false,
+                    canBeDeleted: false
                 }
             },
             {
@@ -250,7 +262,8 @@ Hooks.on("preCreateActor", (actor, data, options, userId) => {
                     dmg: "---",
                     special: "---",
                     notes:  `${game.i18n.localize("MARTIALARTS.Notes.Weapon")}`,
-                    used: false
+                    used: false,
+                    canBeDeleted: false
                 }
             }
         ];
@@ -261,7 +274,8 @@ Hooks.on("preCreateActor", (actor, data, options, userId) => {
                 type: "feat",
                 system: {
                     level: -4,
-                    used: false
+                    used: false,
+                    canBeDeleted: false
                 }
             },
             {
@@ -269,7 +283,8 @@ Hooks.on("preCreateActor", (actor, data, options, userId) => {
                 type: "feat",
                 system: {
                     level: -4,
-                    used: false
+                    used: false,
+                    canBeDeleted: false
                 }
             },
             {
@@ -277,7 +292,8 @@ Hooks.on("preCreateActor", (actor, data, options, userId) => {
                 type: "feat",
                 system: {
                     level: -4,
-                    used: false
+                    used: false,
+                    canBeDeleted: false
                 }
             },
             {
@@ -285,7 +301,8 @@ Hooks.on("preCreateActor", (actor, data, options, userId) => {
                 type: "feat",
                 system: {
                     level: 0,
-                    used: false
+                    used: false,
+                    canBeDeleted: false
                 }
             },
             {
@@ -293,7 +310,8 @@ Hooks.on("preCreateActor", (actor, data, options, userId) => {
                 type: "feat",
                 system: {
                     level: -4,
-                    used: false
+                    used: false,
+                    canBeDeleted: false
                 }
             },
             {
@@ -301,7 +319,8 @@ Hooks.on("preCreateActor", (actor, data, options, userId) => {
                 type: "feat",
                 system: {
                     level: -2,
-                    used: false
+                    used: false,
+                    canBeDeleted: false
                 }
             },
             {
@@ -309,7 +328,8 @@ Hooks.on("preCreateActor", (actor, data, options, userId) => {
                 type: "feat",
                 system: {
                     level: -4,
-                    used: false
+                    used: false,
+                    canBeDeleted: false
                 }
             },
             {
@@ -317,7 +337,8 @@ Hooks.on("preCreateActor", (actor, data, options, userId) => {
                 type: "feat",
                 system: {
                     level: 0,
-                    used: false
+                    used: false,
+                    canBeDeleted: false
                 }
             },
             {
@@ -325,7 +346,8 @@ Hooks.on("preCreateActor", (actor, data, options, userId) => {
                 type: "feat",
                 system: {
                     level: -4,
-                    used: false
+                    used: false,
+                    canBeDeleted: false
                 }
             },
             {
@@ -333,7 +355,8 @@ Hooks.on("preCreateActor", (actor, data, options, userId) => {
                 type: "feat",
                 system: {
                     level: -2,
-                    used: false
+                    used: false,
+                    canBeDeleted: false
                 }
             },
             {
@@ -341,7 +364,8 @@ Hooks.on("preCreateActor", (actor, data, options, userId) => {
                 type: "feat",
                 system: {
                     level: -4,
-                    used: false
+                    used: false,
+                    canBeDeleted: false
                 }
             },
             {
@@ -349,7 +373,8 @@ Hooks.on("preCreateActor", (actor, data, options, userId) => {
                 type: "feat",
                 system: {
                     level: -4,
-                    used: false
+                    used: false,
+                    canBeDeleted: false
                 }
             },
             {
@@ -357,7 +382,8 @@ Hooks.on("preCreateActor", (actor, data, options, userId) => {
                 type: "feat",
                 system: {
                     level: -4,
-                    used: false
+                    used: false,
+                    canBeDeleted: false
                 }
             },
             {
@@ -365,7 +391,8 @@ Hooks.on("preCreateActor", (actor, data, options, userId) => {
                 type: "feat",
                 system: {
                     level: -4,
-                    used: false
+                    used: false,
+                    canBeDeleted: false
                 }
             },
             {
@@ -373,7 +400,8 @@ Hooks.on("preCreateActor", (actor, data, options, userId) => {
                 type: "feat",
                 system: {
                     level: -4,
-                    used: false
+                    used: false,
+                    canBeDeleted: false
                 }
             },
             {
@@ -381,7 +409,8 @@ Hooks.on("preCreateActor", (actor, data, options, userId) => {
                 type: "feat",
                 system: {
                     level: -4,
-                    used: false
+                    used: false,
+                    canBeDeleted: false
                 }
             },
             {
@@ -389,7 +418,8 @@ Hooks.on("preCreateActor", (actor, data, options, userId) => {
                 type: "feat",
                 system: {
                     level: -2,
-                    used: false
+                    used: false,
+                    canBeDeleted: false
                 }
             },
             {
@@ -397,7 +427,8 @@ Hooks.on("preCreateActor", (actor, data, options, userId) => {
                 type: "feat",
                 system: {
                     level: -4,
-                    used: false
+                    used: false,
+                    canBeDeleted: false
                 }
             },
             {
@@ -405,7 +436,8 @@ Hooks.on("preCreateActor", (actor, data, options, userId) => {
                 type: "feat",
                 system: {
                     level: 0,
-                    used: false
+                    used: false,
+                    canBeDeleted: false
                 }
             },
             {
@@ -413,7 +445,8 @@ Hooks.on("preCreateActor", (actor, data, options, userId) => {
                 type: "feat",
                 system: {
                     level: -2,
-                    used: false
+                    used: false,
+                    canBeDeleted: false
                 }
             },
             {
@@ -421,7 +454,8 @@ Hooks.on("preCreateActor", (actor, data, options, userId) => {
                 type: "feat",
                 system: {
                     level: -4,
-                    used: false
+                    used: false,
+                    canBeDeleted: false
                 }
             },
             {
@@ -429,7 +463,8 @@ Hooks.on("preCreateActor", (actor, data, options, userId) => {
                 type: "feat",
                 system: {
                     level: -2,
-                    used: false
+                    used: false,
+                    canBeDeleted: false
                 }
             },
         ];
@@ -437,6 +472,26 @@ Hooks.on("preCreateActor", (actor, data, options, userId) => {
         actor.updateSource({items: _baseMartialArts.concat(_baseFeats)});
     }
 })
+
+Hooks.on("preCreateItem", (item, data, options, userId) => {
+    if (!item.parent || !(item.parent instanceof Actor))
+        return;
+
+    let result = null;
+    switch (item.type) {
+        case "martialArt":
+            result = checkMartialArt(item);
+            break;
+        case "feat":
+            result = checkFeat(item);
+            break;
+        default:
+            break;
+    }
+
+    return result;
+
+});
 
 /**
  * @private
@@ -474,3 +529,39 @@ function registerHandlebars() {
     })
 }
 
+/**
+ * @private
+ * @param item
+ * @return boolean|null|undefined
+ */
+function checkMartialArt(item) {
+    const actor = item.parent.system;
+    let actorVals = {};
+    for (const [key, value] of Object.entries(actor.techniques)) {
+        if(value !== 0)
+            actorVals[key] = value;
+    }
+
+    const prereqList = item.system.activeRequirements;
+
+    if (!prereqList)
+        return null;
+
+    const missingReqs = [];
+
+    for (const [key, val] of Object.entries(prereqList)) {
+        if (!actorVals[key] || actorVals[key] < val)
+            missingReqs.push(key);
+    }
+
+    return missingReqs.length === 0;
+}
+
+/**
+ * @private
+ * @param item
+ * @return boolean|null|undefined
+ */
+function checkFeat(item) {
+    return null;
+}

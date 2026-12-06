@@ -1,4 +1,4 @@
-export class FeatData extends foundry.abstract.TypeDataModel {
+class FeatData extends foundry.abstract.TypeDataModel {
     /**
      * @override
      * @return DataSchema
@@ -10,6 +10,7 @@ export class FeatData extends foundry.abstract.TypeDataModel {
         const fields = foundry.data.fields;
 
         return {
+            name: new fields.StringField({ required: true, blank: true, initial: "", gmOnly: true }),
             level: new fields.NumberField({
                 required: false,
                 integer: true,
@@ -17,6 +18,9 @@ export class FeatData extends foundry.abstract.TypeDataModel {
                 initial: null,
                 choices: levelChoice }),
             used: new fields.BooleanField({ required: true, initial: false }),
+            canBeDeleted: new fields.BooleanField({ required: false, initial: true }),
         };
     }
 }
+
+export default FeatData

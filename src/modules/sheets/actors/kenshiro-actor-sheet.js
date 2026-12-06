@@ -442,6 +442,8 @@ export class KenshiroActorSheet extends foundry.applications.api.HandlebarsAppli
         const item = this.actor.items.get(itemId);
         if(!item)
             return;
+        if (!item.system.canBeDeleted)
+            return;
 
         const del = game.i18n.localize("KENSHIRO.Actions.Delete");
         const cancel = game.i18n.localize("KENSHIRO.Actions.Cancel");

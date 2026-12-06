@@ -24,4 +24,5 @@
  * @property {string|undefined|null} system.dmg
  * @property {string|undefined|null} system.special
  * @property {string|undefined|null} system.notes
+ * @property {boolean} system.canBeDeleted
  */

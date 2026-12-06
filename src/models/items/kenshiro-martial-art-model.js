@@ -42,7 +42,38 @@ export class MartialArtData extends foundry.abstract.TypeDataModel {
             special: new fields.StringField({ required: true, blank: true, initial: "---", gmOnly: true }),
             notes: new fields.StringField({ required: true, blank: true, initial: "---", gmOnly: true }),
             used: new fields.BooleanField({ required: true, initial: false }),
+            canBeDeleted: new fields.BooleanField({ required: false, initial: true }),
         };
+    }
+
+    /** @override */
+    prepareDerivedData() {
+        super.prepareDerivedData();
+
+        const reqs = this.requirements;
+        if (!reqs) {
+            this.activeRequirements = {};
+            return;
+        }
+
+        const { schools, ...baseReqs } = reqs;
+        const active = {};
+
+        for (const [key, val] of Object.entries(baseReqs)) {
+            if (val !== null && val !== undefined && val !== "" && val !== 0) {
+                active[key] = val;
+            }
+        }
+
+        if (schools) {
+            for (const [key, val] of Object.entries(schools)) {
+                if (val !== null && val !== undefined) {
+                    active[key] = val;
+                }
+            }
+        }
+
+        this.activeRequirements = active;
     }
 
     /**
