@@ -12,6 +12,9 @@
       "MartialArts": "Tecniche Segrete di Arti Marziali"
     },
     "Stats": {
+      "Schools": {
+        "Title": "Prerequisiti di Scuola"
+      },
       "Locations": {
         "Shortened": {
           "Head": "TE",

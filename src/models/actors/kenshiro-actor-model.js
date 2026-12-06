@@ -1,6 +1,8 @@
 export class CharacterData extends foundry.abstract.TypeDataModel {
 
     static defineSchema() {
+        /** @type{number[]}*/
+        const levelChoice = [null, -4, -2, 0, 1, 2, 3];
         const fields = foundry.data.fields;
 
         return {
@@ -116,7 +118,17 @@ export class CharacterData extends foundry.abstract.TypeDataModel {
                     physicalParry: new fields.NumberField({initial: 0}),
                     mechanicalParry: new fields.NumberField({initial: 0}),
                 })
-            })
+            }),
+
+            schools: new fields.SchemaField({
+                hokuto: new fields.NumberField({required: true, integer: true, nullable: true, choices: levelChoice, gmOnly: true}),
+                nanto: new fields.NumberField({required: true, integer: true, nullable: true, choices: levelChoice, gmOnly: true}),
+                gento: new fields.NumberField({required: true, integer: true, nullable: true, choices: levelChoice, gmOnly: true}),
+                koryu: new fields.NumberField({required: true, integer: true, nullable: true, choices: levelChoice, gmOnly: true}),
+                jen: new fields.NumberField({required: true, integer: true, nullable: true, choices: levelChoice, gmOnly: true}),
+                shura: new fields.NumberField({required: true, integer: true, nullable: true, choices: levelChoice, gmOnly: true}),
+                taishen: new fields.NumberField({required: true, integer: true, nullable: true, choices: levelChoice, gmOnly: true}),
+            }),
         };
     }
 

@@ -10,6 +10,9 @@
       "MartialArts": "Martial Arts"
     },
     "Stats": {
+      "Schools": {
+        "Title": "School Prerequisites"
+      },
       "Locations": {
         "Shortened": {
           "Head": "HE",

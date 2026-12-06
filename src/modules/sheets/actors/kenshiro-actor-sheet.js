@@ -1,4 +1,5 @@
 import {bindSearchFilters} from "../../utils.js";
+import {SCHOOL_LEVEL_OPTIONS} from "../../constants.js";
 
 /**
  * Character sheet for Kenshiro GDR from Nexus
@@ -68,7 +69,7 @@ export class KenshiroActorSheet extends foundry.applications.api.HandlebarsAppli
             template: "systems/kenshiro/templates/partials/actor/character/stats/kenshiro-actor-stats-resources-partial.hbs"
         },
         derivedData: {
-            template: "systems/kenshiro/templates/partials/actor/character/stats/kenshiro-actor-stats-derived.hbs"
+            template: "systems/kenshiro/templates/partials/actor/character/stats/kenshiro-actor-stats-bottom.hbs"
         },
         feats: {
             template: "systems/kenshiro/templates/partials/actor/character/kenshiro-actor-feats.hbs"
@@ -105,6 +106,8 @@ export class KenshiroActorSheet extends foundry.applications.api.HandlebarsAppli
         context.system = this.actor.system;
         context.actorName = this.actor.name;
         context.isGm = game.user.isGM;
+        context.schools = this.actor.system.schools;
+        context.schoolLevelOptions = SCHOOL_LEVEL_OPTIONS;
 
         this._prepareItems(context);
 

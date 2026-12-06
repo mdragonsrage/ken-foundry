@@ -541,6 +541,10 @@ function checkMartialArt(item) {
         if(value !== 0)
             actorVals[key] = value;
     }
+    for (const [key, value] of Object.entries(actor.schools)) {
+        if(value !== 0 && value !== null && value !== undefined)
+            actorVals[key] = value;
+    }
 
     const prereqList = item.system.activeRequirements;
 
